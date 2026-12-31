@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "bhavani",
+    "title": "Bhavani Fashion Designing Institute",
+    "industry": "Fashion & education",
+    "description": "A digital presence and creative content project for a fashion education institute, designed to communicate its courses, share institute updates and make it easier for prospective students to connect.",
+    "scope": "Website showcase, brand identity/logo work, social media creatives and reel content",
+    "link": "https://bhavani-website.netlify.app/",
+    "tags": [
+      "Websites & Apps",
+      "Branding",
+      "Social Media",
+      "Video"
+    ],
+    "type": "client",
+    "label": "Website preview",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "8.webp",
+        "caption": "Bhavani Fashion Designing Institute · Desktop website"
+      },
+      {
+        "file": "8m.webp",
+        "caption": "Bhavani Fashion Designing Institute · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "8.webp",
+    "video": "",
+    "features": [
+      "Course Showcase",
+      "Institute Updates",
+      "Student Enquiries"
+    ]
+  },
+  {
+    "slug": "signature-events",
+    "title": "Signature Events by Prasuna",
+    "industry": "Events & décor",
+    "description": "A visual-first web and content project for an event décor and celebration business, built to showcase its services and event portfolio.",
+    "scope": "Event website, project galleries, enquiry flows, promotional reels and branded creatives.",
+    "link": "https://signatureeventsusa.com/",
+    "tags": [
+      "Websites & Apps",
+      "Social Media",
+      "Video"
+    ],
+    "type": "client",
+    "label": "Visit website",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "10.webp",
+        "caption": "Signature Events by Prasuna · Desktop website"
+      },
+      {
+        "file": "10m.webp",
+        "caption": "Signature Events by Prasuna · Mobile website"
+      },
+      {
+        "file": "event-0.webp",
+        "caption": "Save the date invitation",
+        "kind": "poster",
+        "categories": [
+          "Branding",
+          "Social Media"
+        ]
+      },
+      {
+        "file": "event-1.webp",
+        "caption": "Wedding announcement",
+        "kind": "poster",
+        "categories": [
+          "Branding",
+          "Social Media"
+        ]
+      },
+      {
+        "file": "event-2.webp",
+        "caption": "Birthday celebration poster",
+        "kind": "poster",
+        "categories": [
+          "Branding",
+          "Social Media"
+        ]
+      }
+    ],
+    "metrics": [],
+    "cover": "10.webp",
+    "video": "signature.mp4",
+    "social": "https://www.instagram.com/signature_events_prasuna/",
+    "poster": "reel.webp",
+    "features": [
+      "Event Portfolio",
+      "Décor Services",
+      "Event Enquiries"
+    ]
+  },
+  {
+    "slug": "jl-sand",
+    "title": "JL Sand Suppliers",
+    "industry": "Construction",
+    "description": "A brand and website concept for a construction-materials supplier, designed to present products and contact information professionally.",
+    "scope": "Logo design, promotional flyer creatives and website design/redesign preview.",
+    "link": "https://jl-sand-suppliers.netlify.app/",
+    "tags": [
+      "Websites & Apps",
+      "Branding"
+    ],
+    "type": "client",
+    "label": "Website preview",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "14.webp",
+        "caption": "JL Sand Suppliers · Desktop website"
+      },
+      {
+        "file": "14m.webp",
+        "caption": "JL Sand Suppliers · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "14.webp",
+    "video": "",
+    "features": [
+      "Product Catalogue",
+      "Material Information",
+      "Supplier Contact Details"
+    ]
+  },
+  {
+    "slug": "weddings-by-prasuna",
+    "title": "Weddings by Prasuna",
+    "industry": "Weddings",
+    "description": "A dedicated wedding-focused digital experience that presents décor and celebration services through elegant visual storytelling.",
+    "scope": "Wedding website and service presentation",
+    "link": "https://weddingsbyprasuna.com/",
+    "tags": [
+      "Websites & Apps"
+    ],
+    "type": "client",
+    "label": "Visit website",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "13.webp",
+        "caption": "Weddings by Prasuna · Desktop website"
+      },
+      {
+        "file": "13m.webp",
+        "caption": "Weddings by Prasuna · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "13.webp",
+    "video": "",
+    "features": [
+      "Wedding Décor",
+      "Celebration Services",
+      "Visual Storytelling"
+    ]
+  },
+  {
+    "slug": "triopath-careers",
+    "title": "Triopath Careers",
+    "industry": "Career services",
+    "description": "Career services and staffing website, with structured services, resources and contact flows.",
+    "scope": "Career services website and contact flows",
+    "link": "https://triopathcareers.com/",
+    "tags": [
+      "Websites & Apps"
+    ],
+    "type": "owned",
+    "label": "Visit website",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "6.webp",
+        "caption": "Triopath Careers · Desktop website"
+      },
+      {
+        "file": "6m.webp",
+        "caption": "Triopath Careers · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "6.webp",
+    "video": "",
+    "features": [
+      "Career Services",
+      "Staffing Solutions",
+      "Career Resources",
+      "Contact Options"
+    ]
+  },
+  {
+    "slug": "mango-store",
+    "title": "Mango Store",
+    "industry": "Food & agriculture",
+    "description": "A seasonal storefront for discovering mango varieties and ordering fruit online.",
+    "scope": "Responsive website concept for food & agriculture.",
+    "link": "https://mango-business-zeta.vercel.app/",
+    "tags": [
+      "Websites & Apps",
+      "Concept Demos"
+    ],
+    "type": "concept",
+    "label": "View concept",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "16.webp",
+        "caption": "Mango Store · Desktop website"
+      },
+      {
+        "file": "16m.webp",
+        "caption": "Mango Store · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "16.webp",
+    "video": "",
+    "features": [
+      "Seasonal Storefront",
+      "Mango Varieties",
+      "Online Ordering"
+    ]
+  },
+  {
+    "slug": "fashion-store",
+    "title": "Fashion Store",
+    "industry": "E-commerce",
+    "description": "An apparel storefront built around editorial photography and collection browsing.",
+    "scope": "Responsive website concept for e-commerce.",
+    "link": "https://clothing-store-amber.vercel.app/",
+    "tags": [
+      "Websites & Apps",
+      "Concept Demos"
+    ],
+    "type": "concept",
+    "label": "View concept",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "17.webp",
+        "caption": "Fashion Store · Desktop website"
+      },
+      {
+        "file": "17m.webp",
+        "caption": "Fashion Store · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "17.webp",
+    "video": "",
+    "features": [
+      "Collection Browsing",
+      "Editorial Photography",
+      "Responsive Design"
+    ]
+  },
+  {
+    "slug": "lumiere",
+    "title": "Lumiere",
+    "industry": "Restaurant & hospitality",
+    "description": "A restaurant concept connecting the dining experience, menu and reservations.",
+    "scope": "Responsive website concept for restaurant & hospitality.",
+    "link": "https://resturant-theme.vercel.app/",
+    "tags": [
+      "Websites & Apps",
+      "Concept Demos"
+    ],
+    "type": "concept",
+    "label": "View concept",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "18.webp",
+        "caption": "Lumiere · Desktop website"
+      },
+      {
+        "file": "18m.webp",
+        "caption": "Lumiere · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "18.webp",
+    "video": "",
+    "features": [
+      "Digital Menu",
+      "Table Reservations",
+      "Dining Experience"
+    ]
+  },
+  {
+    "slug": "elegante-studio",
+    "title": "Elegante Studio",
+    "industry": "Interior design",
+    "description": "A studio portfolio presenting interiors through room photography and project stories.",
+    "scope": "Responsive website concept for interior design.",
+    "link": "https://elegante-studio.vercel.app/",
+    "tags": [
+      "Websites & Apps",
+      "Concept Demos"
+    ],
+    "type": "concept",
+    "label": "View concept",
+    "approved": false,
+    "gallery": [
+      {
+        "file": "19.webp",
+        "caption": "Elegante Studio · Desktop website"
+      },
+      {
+        "file": "19m.webp",
+        "caption": "Elegante Studio · Mobile website"
+      }
+    ],
+    "metrics": [],
+    "cover": "19.webp",
+    "video": "",
+    "features": [
+      "Interior Portfolio",
+      "Room Photography",
+      "Project Stories"
+    ]
+  }
+]

@@ -1,0 +1,510 @@
+.story,
+.reachTop,
+.categoryIntro {
+  @apply grid items-center gap-[32px];
+}
+.story h1,
+.reachTop h1 {
+  font-size: clamp(40px, 5.1vw, 76px);
+}
+.story em {
+  font:
+    italic 1.04em/1.1 Georgia,
+    serif;
+  letter-spacing: -0.06em;
+  color: #955900;
+}
+.story hr {
+  border: 0;
+  border-top: 1px solid #17120723;
+  margin: 25px 0;
+}
+.sourceLink {
+  @apply inline-flex gap-[6px] items-center mt-[18px];
+  border-bottom: 2px solid #ffbf17;
+  font-weight: 750;
+}
+.trinity {
+  @apply relative isolate overflow-hidden rounded-[26px] text-white;
+  aspect-ratio: 1.33;
+  background: radial-gradient(ellipse at 50% 54%, #483514, #14120f 68%);
+}
+.trinity i {
+  @apply absolute rounded-full;
+  width: 48%;
+  aspect-ratio: 1;
+  border: 1px solid #ffdc88aa;
+  left: 26%;
+  top: 7%;
+  box-shadow: inset 0 0 38px #ffbf231c;
+  animation: breathe 5s ease-in-out infinite alternate;
+}
+.trinity i:nth-child(2) {
+  left: 14%;
+  top: 29%;
+  animation-delay: -2s;
+}
+.trinity i:nth-child(3) {
+  left: 38%;
+  top: 29%;
+  animation-delay: -4s;
+}
+@keyframes breathe {
+  to {
+    scale: 1.07;
+    box-shadow: inset 0 0 65px #ffbf2330;
+  }
+}
+.trinity img {
+  @apply absolute;
+  width: 15%;
+  left: 42.5%;
+  top: 44%;
+  filter: url(#tmAlpha);
+}
+.trinity span {
+  @apply absolute font-bold;
+  top: 19%;
+  left: 50%;
+  translate: -50%;
+  font-size: clamp(11px, 1.1vw, 18px);
+}
+.trinity span:nth-last-child(2) {
+  left: 28%;
+  top: 66%;
+}
+.trinity span:last-child {
+  left: 72%;
+  top: 66%;
+}
+.principles,
+.reachWays {
+  @apply grid gap-[14px] mt-[30px];
+}
+.principles article,
+.reachWays a {
+  @apply rounded-[20px];
+  padding: clamp(18px, 2vw, 32px);
+  border: 1px solid #1919171f;
+  background: #faf9f4;
+}
+.principles article:nth-child(2) {
+  background: var(--gold);
+}
+.principles article:first-child {
+  @apply text-white;
+  background: #171511;
+}
+.principles article:first-child p {
+  color: #fffc;
+}
+.principles h3 {
+  @apply mt-[24px];
+}
+.reachWays {
+  margin: 34px 0 24px;
+}
+.reachWays a {
+  @apply min-w-0;
+  transition: 0.35s;
+}
+.reachWays a:hover,
+.reachWays a:active {
+  background: #fff0c1;
+  transform: translateY(-3px);
+}
+.reachWays svg:first-child {
+  @apply text-[26px];
+  color: #956200;
+}
+.reachWays a:nth-child(2) svg:first-child {
+  color: #097850;
+}
+.reachWays a:nth-child(4) svg:first-child {
+  color: #b43757;
+}
+.reachWays svg + svg {
+  float: right;
+}
+.reachWays b {
+  @apply block;
+  margin: 18px 0 6px;
+}
+.reachWays span {
+  @apply text-[14px];
+  color: #494740;
+}
+.medallion {
+  @apply grid place-items-center w-full relative overflow-hidden min-h-[188px] rounded-[16px] isolate;
+  aspect-ratio: 1.85;
+  background: radial-gradient(ellipse at 65% 30%, #51432b, #181611 70%);
+  --metal: #ffc950;
+  color: #ffe8b2;
+}
+.medallion.Marketing {
+  --metal: #ffa769;
+  background: radial-gradient(ellipse at 40% 25%, #66391b, #20130b 76%);
+  color: #ffdcc4;
+}
+.medallion.Creativity {
+  --metal: #ffe192;
+  background: radial-gradient(ellipse at 55% 25%, #645433, #201c14 76%);
+}
+.medallion.Integrated {
+  --metal: #fff0bf;
+}
+.etch,
+.etch i {
+  @apply absolute inset-0 pointer-events-none;
+}
+.etch {
+  transition: transform 1.15s;
+}
+.etch i {
+  @apply rounded-full;
+  inset: 50% auto auto 50%;
+  width: 94%;
+  height: 55%;
+  border: 1px solid currentColor;
+  opacity: 0.12;
+}
+.coin {
+  @apply grid place-items-center mb-[8px];
+  width: clamp(82px, 7vw, 118px);
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #fff4cb, var(--metal) 60%, #d68615);
+  border: 1px solid #ffebac;
+  color: #201703;
+  border-radius: 27%;
+  box-shadow:
+    -1px 2px #9c6106,
+    -2px 5px #9c6106,
+    -3px 7px #754307,
+    0 20px 22px #0007;
+  transform: perspective(350px) rotateX(16deg) rotateY(-17deg) rotateZ(-9deg);
+  transition: transform 0.62s cubic-bezier(0.17, 0.85, 0.25, 1);
+}
+.coin svg {
+  width: 61%;
+  height: 61%;
+  filter: drop-shadow(0 1px #fff9);
+}
+.medallion small,
+.flow {
+  @apply absolute text-[10px] font-bold top-[14px] left-[16px];
+  letter-spacing: 0.12em;
+}
+.flow {
+  @apply text-center text-[12px];
+  inset: auto 0 12px;
+  letter-spacing: 0.04em;
+}
+.service strong {
+  @apply justify-between w-full;
+  margin-top: auto;
+}
+.service strong svg {
+  @apply rounded-full p-[8px] w-[34px] h-[34px];
+  background: var(--gold);
+}
+.service:hover .coin,
+.service:focus-visible .coin,
+.service:active .coin,
+.observed .coin {
+  transform: perspective(350px) rotateX(0) rotateY(0) rotateZ(5deg) scale(1.08);
+}
+.service:hover .etch,
+.observed .etch {
+  transform: rotate(28deg);
+}
+.categoryIntro {
+  @apply gap-[12px];
+}
+.categoryIntro p {
+  @apply m-0;
+}
+.scopeText {
+  @apply p-[22px];
+  background: #fff6da;
+  border-left: 4px solid #f9b509;
+  border-radius: 0 16px 16px 0;
+}
+.two > .medallion {
+  align-self: center;
+  aspect-ratio: 1.3;
+}
+.two > .medallion .coin {
+  width: 32%;
+}
+@media (min-width: 620px) {
+  .principles,
+  .reachWays {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 870px) {
+  .story,
+  .reachTop,
+  .categoryIntro {
+    grid-template-columns: 1fr 1fr;
+    gap: 6%;
+  }
+  .story h1 {
+    font-size: 4.65vw;
+  }
+  .categoryIntro {
+    grid-template-columns: 40% 54%;
+  }
+}
+@media (min-width: 1100px) {
+  .reachWays {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 630px) and (max-width: 800px) {
+  .cols:has(.service) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 619px) {
+  .reachWays {
+    @apply gap-[9px];
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reachWays a {
+    @apply p-[14px];
+  }
+  .reachWays span {
+    @apply text-[12px];
+  }
+  .reachWays a:nth-child(3) {
+    grid-column: 1/-1;
+    order: 4;
+  }
+  .reachWays a:nth-child(4) {
+    grid-column: 1/-1;
+  }
+  .reachTop {
+    @apply gap-[4px];
+  }
+}
+.booking,
+.bookDrawer {
+  @apply text-white rounded-[22px];
+  --paper: #1e1e1e;
+  color-scheme: dark;
+  background: var(--paper);
+  padding: clamp(17px, 2.5vw, 34px);
+}
+.bookDrawer {
+  inset: 0 0 0 auto;
+  margin: auto 0;
+  width: min(100%, 1120px);
+  height: 100dvh;
+  max-height: 100dvh;
+  padding-top: 0;
+  border-radius: 0;
+  animation-name: slideIn;
+}
+.bookDrawer .drawerTop {
+  background: var(--paper);
+  z-index: 5;
+  padding: 19px 0 6px;
+}
+.bookDrawer .drawerTop button {
+  @apply h-[38px] w-[38px];
+  background: #333;
+}
+.drawerTop h2,
+.booking h2 {
+  font-size: clamp(23px, 2.7vw, 34px);
+  color: #ffb601;
+}
+.booking > p,
+.bookDrawer > p {
+  @apply text-[14px] pb-[16px] max-w-none;
+  color: #ccc;
+  border-bottom: 1px solid #ffffff24;
+  margin: 5px 0 24px;
+}
+.book .box,
+.book .timeStrip select {
+  @apply relative min-w-0 rounded-[9px] block;
+  border: 1px solid #ffffff60;
+  background: var(--paper);
+}
+.book .box:focus-within,
+.book .timeStrip select:focus {
+  border-color: #ffba11;
+  box-shadow: 0 0 0 2px #ffb80124;
+}
+.book .box > span {
+  @apply absolute left-[8px] text-[11px] font-extrabold text-white uppercase;
+  top: -8px;
+  background: var(--paper);
+  padding: 0 4px;
+  line-height: 15px;
+  letter-spacing: 0;
+}
+.book .box b,
+.appointment b {
+  color: #ffb000;
+}
+.book .box input,
+.book .box select,
+.book textarea,
+.book .servicePick button,
+.book .timeStrip select {
+  @apply m-0 min-w-0 max-w-full w-full min-h-[47px];
+  padding: 12px 11px;
+  background: none;
+  color: #f6f6f6;
+  font:
+    500 15px/1.4 "Manrope Variable",
+    sans-serif;
+}
+.book .box input,
+.book .box select,
+.book textarea {
+  border: none;
+  outline: none;
+}
+.book textarea {
+  resize: vertical;
+}
+.book option {
+  @apply text-white;
+  background: #252525;
+}
+.servicePick,
+.wide {
+  grid-column: 1/-1;
+}
+.book .servicePick button {
+  @apply flex justify-between items-center gap-[8px] text-left;
+}
+.book .servicePick button[aria-expanded="true"] svg {
+  transform: rotate(45deg);
+}
+.book .choice {
+  @apply text-[13px] min-h-[42px];
+  line-height: 1.4;
+  color: #eee;
+}
+.book .choice input {
+  accent-color: #ffbf14;
+}
+.appointment legend {
+  @apply text-[12px] font-extrabold uppercase;
+  padding: 0 0 10px;
+}
+.dayStrip label {
+  @apply relative cursor-pointer;
+}
+.dayStrip input {
+  @apply absolute inset-0 opacity-0 m-0 h-full cursor-pointer;
+}
+.dayStrip span {
+  @apply grid place-items-center rounded-[9px] text-[12px];
+  line-height: 1.3;
+  background: #ffffff05;
+  border: 1px solid #ffffff40;
+  padding: 5px 0;
+}
+.dayStrip strong {
+  @apply block text-[20px];
+  line-height: 1.15;
+}
+.dayStrip input:checked + span {
+  background: #ffbc11;
+  border-color: #ffbc11;
+  color: #17130e;
+}
+.dayStrip input:focus-visible + span {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+.book p,
+.termsRow {
+  @apply text-[13px] m-0 max-w-none;
+  color: #ccc;
+  line-height: 1.5;
+}
+.appointment p {
+  @apply mt-[8px];
+}
+.termsRow,
+.submitRow {
+  @apply flex items-center flex-wrap;
+  gap: 8px 18px;
+}
+.termsRow a {
+  text-decoration: underline;
+}
+.book .button {
+  @apply m-0 justify-center;
+  min-width: 170px;
+  color: #15120d;
+  background: #ffb509;
+}
+.book .button:hover {
+  background: #ffcf58;
+}
+.book [role="status"]:empty {
+  display: none;
+}
+.book [role="status"] {
+  color: #ffca47;
+}
+@container (min-width:540px) {
+  .bookFields {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .bookFields > .box {
+    grid-column: span 3;
+  }
+  .bookFields > .third {
+    grid-column: span 2;
+  }
+  .bookFields > .wide {
+    grid-column: 1/-1;
+  }
+  .bookOptions {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@container (min-width:800px) {
+  .slotGrid {
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .bookDrawer {
+    @apply px-[16px];
+    padding-bottom: max(28px, env(safe-area-inset-bottom));
+  }
+  .book .box input,
+  .book .box select,
+  .book textarea {
+    @apply text-[16px];
+  }
+  .book .timeStrip select {
+    @apply text-[14px];
+    padding: 9px 3px;
+  }
+  .book .servicePick button {
+    @apply pt-[16px];
+  }
+  .book .button {
+    @apply w-full;
+  }
+  .booking {
+    margin-inline: -7px;
+  }
+  .book .box > span {
+    @apply text-[10px];
+  }
+  .book .timeStrip {
+    @apply gap-[4px];
+  }
+}
