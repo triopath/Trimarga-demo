@@ -748,7 +748,7 @@ main {
 }
 
 header .logo img+img {
-  filter: invert(1);
+  filter: none;
   mix-blend-mode: multiply;
 }
 
@@ -1261,5 +1261,145 @@ footer .logo img+img {
     from {
       transform: rotate(-50deg) scale(0.65);
     }
+  }
+}
+
+
+
+/* =========================================
+   WHY TRIMARGA — CONTINUOUS SCULPTURE MOTION
+========================================= */
+
+.sculpture-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  perspective: 1000px;
+  isolation: isolate;
+}
+
+.reasonGrid .sculpture-stage .sculpture-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 320px;
+  overflow: visible;
+  transform: none;
+  transition: none;
+  animation: none;
+}
+
+.sculpture-motion {
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+
+/* =========================================
+   CARD 1 — SYNCHRONIZED CIRCULAR FLOW
+========================================= */
+
+.sculpture-motion-0 {
+  animation: sculptureCircularFlow 14s linear infinite;
+}
+
+@keyframes sculptureCircularFlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================
+   CARD 2 — PREMIUM FLOATING MOTION
+========================================= */
+
+.sculpture-motion-1 {
+  animation: sculptureFloating 4.5s ease-in-out infinite;
+}
+
+@keyframes sculptureFloating {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+
+/* =========================================
+   CARD 3 — CONTINUOUS 360° ROTATION
+========================================= */
+
+.reasonGrid .sculpture-stage .sculpture-svg-2 {
+  transform-origin: center;
+  will-change: transform;
+  animation: sculptureLayerRotation 12s linear infinite;
+}
+
+@keyframes sculptureLayerRotation {
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+
+/* =========================================
+   HOVER — PAUSE WITHOUT RESETTING
+========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .reasonGrid article:hover .sculpture-motion,
+  .reasonGrid article:hover .sculpture-svg-2 {
+    animation-play-state: paused;
+  }
+}
+
+
+/* =========================================
+   MOBILE OPTIMIZATION
+========================================= */
+
+@media (max-width: 800px) {
+  .sculpture-motion-0 {
+    animation-duration: 16s;
+  }
+
+  .sculpture-motion-1 {
+    animation-duration: 5s;
+  }
+
+  .reasonGrid .sculpture-stage .sculpture-svg-2 {
+    animation-duration: 14s;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .reasonGrid .sculpture-motion,
+  .reasonGrid .sculpture-stage .sculpture-svg-2 {
+    animation: none;
+    transform: none;
+    will-change: auto;
   }
 }

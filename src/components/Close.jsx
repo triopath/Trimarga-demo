@@ -66,19 +66,16 @@ export default function Close() {
 					{/* Action buttons */}
 
 					<ScrollReveal delay={300} duration={1200} distance={40} once={false}>
-						<div
-							className="
-								actions mt-[30px]
-								flex flex-wrap items-center
-								gap-3.5
-
-								max-[801px]:mt-[22px]
-								max-[801px]:gap-2.5
-							"
-						>
-							<Button>Get a Free Consultation</Button>
-
-							<Button quiet to={wa}>
+						<div className="actions mt-[30px] flex flex-nowrap items-center gap-2 max-[801px]:mt-[22px] sm:flex-wrap sm:gap-3.5">
+							<Button className="flex-1 min-w-0 justify-center whitespace-nowrap px-2 py-2.5 text-xs sm:flex-none sm:px-6 sm:py-3.5 sm:text-sm">
+								<span className="hidden sm:inline">Get a </span>Free
+								Consultation
+							</Button>
+							<Button
+								quiet
+								to={wa}
+								className="flex-1 min-w-0 justify-center whitespace-nowrap px-3 py-2.5 text-xs sm:flex-none sm:px-6 sm:py-3.5 sm:text-sm"
+							>
 								Chat on WhatsApp
 							</Button>
 						</div>

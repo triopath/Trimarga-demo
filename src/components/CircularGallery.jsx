@@ -453,7 +453,7 @@ export default function CircularGallery({ projects, types }) {
 					{/* Gallery Navigation */}
 
 					{count > 1 && (
-						<div className="shrink-0">
+						<div className="shrink-0 max-[801px]:hidden">
 							<Controls label="project" step={step} />
 						</div>
 					)}

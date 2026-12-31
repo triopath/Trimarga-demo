@@ -7,74 +7,74 @@
 
 
 .liquid-btn::before {
-    content: "";
-    position: absolute;
-    inset-inline: -12%;
-    bottom: -145%;
-    height: 220%;
-    border-radius: 42% 48% 36% 44%;
-    background: linear-gradient(180deg, #ffd45c 0%, #ffc636 100%);
-    transform: translate3d(0, 0, 0) rotate(0deg);
-    transition:
-        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    z-index: 0;
-    pointer-events: none;
+	content: "";
+	position: absolute;
+	inset-inline: -12%;
+	bottom: -145%;
+	height: 220%;
+	border-radius: 42% 48% 36% 44%;
+	background: linear-gradient(180deg, #ffd45c 0%, #ffc636 100%);
+	transform: translate3d(0, 0, 0) rotate(0deg);
+	transition:
+		transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+		border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+	z-index: 0;
+	pointer-events: none;
 }
 
 .liquid-btn:hover::before,
 .liquid-btn:focus-visible::before {
-    border-radius: 26% 30% 20% 24%;
-    transform: translate3d(0, -68%, 0) rotate(8deg);
+	border-radius: 26% 30% 20% 24%;
+	transform: translate3d(0, -68%, 0) rotate(8deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .liquid-btn::before {
-        transition: none;
-    }
+	.liquid-btn::before {
+		transition: none;
+	}
 
-    .liquid-btn:hover::before,
-    .liquid-btn:focus-visible::before {
-        transform: translate3d(0, -68%, 0);
-    }
+	.liquid-btn:hover::before,
+	.liquid-btn:focus-visible::before {
+		transform: translate3d(0, -68%, 0);
+	}
 }
 
 
 
 .drawer.bookDrawer {
-    padding: 16px 18px;
+	padding: 16px 18px;
 }
 
 .drawer.bookDrawer .drawerTop {
-    padding-bottom: 8px;
-    margin-bottom: 8px;
+	padding-bottom: 8px;
+	margin-bottom: 8px;
 }
 
 .drawer.bookDrawer .compactForm label {
-    margin-bottom: 4px;
-    font-size: 12.5px;
+	margin-bottom: 4px;
+	font-size: 12.5px;
 }
 
 .drawer.bookDrawer .compactForm input,
 .drawer.bookDrawer .compactForm textarea,
 .drawer.bookDrawer .compactForm select {
-    padding: 6px 10px;
-    font-size: 13px;
-    line-height: 1.3;
+	padding: 6px 10px;
+	font-size: 13px;
+	line-height: 1.3;
 }
 
 .drawer.bookDrawer .compactForm input,
 .drawer.bookDrawer .compactForm select {
-    min-height: 34px;
+	min-height: 34px;
 }
 
 .drawer.bookDrawer .compactForm textarea {
-    min-height: 64px;
+	min-height: 64px;
 }
 
 .drawer.bookDrawer .compactForm ::placeholder {
-    font-size: 11.5px;
-    opacity: 0.7;
+	font-size: 11.5px;
+	opacity: 0.7;
 }
 
 
@@ -100,15 +100,15 @@
 	animation: rise 0.25s ease-out;
 }
 
-.connectList > * {
+.connectList>* {
 	@apply flex items-center text-left w-full rounded-[12px];
 	gap: var(--row-gap);
 	padding: var(--row-pad-y) var(--row-pad-x);
 	font-weight: 700;
 }
 
-.connectList > a > span,
-.connectList > button > span {
+.connectList>a>span,
+.connectList>button>span {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -116,14 +116,14 @@
 	line-height: 1.15;
 }
 
-.connectList > div {
+.connectList>div {
 	@apply justify-between rounded-none;
 	padding-top: 4px;
 	padding-bottom: var(--header-pb);
 	border-bottom: 1px solid #1111;
 }
 
-.connectList > div button {
+.connectList>div button {
 	@apply font-medium text-[13px] px-2 py-1 rounded-md;
 }
 
@@ -143,8 +143,8 @@
 	color: #555;
 }
 
-.connectList > a:hover,
-.connectList > button:hover {
+.connectList>a:hover,
+.connectList>button:hover {
 	background: #f6f5f1;
 }
 
@@ -159,4 +159,144 @@
 	--icon-pad: 8px;
 	--header-pb: 8px;
 	--sub-mt: 1px;
+}
+
+
+.why-trimarga .why-sculpture-stage {
+	position: relative;
+	display: grid;
+	place-items: center;
+	width: 100%;
+	perspective: 900px;
+	isolation: isolate;
+}
+
+/* Prevent existing SVG hover transforms
+				   from conflicting with the new animations */
+
+.why-trimarga .reasonGrid .why-card .why-sculpture,
+.why-trimarga .reasonGrid .why-card:hover .why-sculpture {
+	transform: none;
+	transition: none;
+	animation: none;
+}
+
+.why-trimarga .why-motion {
+	transform-box: fill-box;
+	transform-origin: center;
+	will-change: transform;
+}
+
+/* =====================================
+				   CARD 1 — CONTINUOUS CIRCULAR FLOW
+				===================================== */
+
+.why-trimarga .why-motion-0 {
+	animation: trimargaCircularFlow 8s linear infinite;
+}
+
+@keyframes trimargaCircularFlow {
+	from {
+		transform: rotate(0deg);
+	}
+
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* =====================================
+				   CARD 2 — SMOOTH FLOATING MOTION
+				===================================== */
+
+.why-trimarga .why-motion-1 {
+	animation: trimargaFloating 2s ease-in-out infinite;
+}
+
+@keyframes trimargaFloating {
+
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+
+	50% {
+		transform: translateY(-14px);
+	}
+}
+
+/* =====================================
+				   CARD 3 — 360 DEGREE ROTATION
+				===================================== */
+
+.why-trimarga .reasonGrid .why-card .why-sculpture-2,
+.why-trimarga .reasonGrid .why-card:hover .why-sculpture-2 {
+	transform-origin: center;
+	will-change: transform;
+	animation: trimargaLayerRotation 8s linear infinite;
+}
+
+@keyframes trimargaLayerRotation {
+	from {
+		transform: rotateY(0deg);
+	}
+
+	to {
+		transform: rotateY(360deg);
+	}
+}
+
+/* =====================================
+				   PAUSE ANIMATIONS OUTSIDE VIEWPORT
+				===================================== */
+
+.why-trimarga .reasonGrid .why-card[data-visible="false"] .why-motion,
+.why-trimarga .reasonGrid .why-card[data-visible="false"] .why-sculpture-2 {
+	animation-play-state: paused;
+}
+
+/* =====================================
+				   HOVER — PAUSE AND RESUME
+				===================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+	.why-trimarga .reasonGrid .why-card:hover .why-motion,
+	.why-trimarga .reasonGrid .why-card:hover .why-sculpture-2 {
+		animation-play-state: paused;
+	}
+}
+
+/* =====================================
+				   MOBILE ANIMATION OPTIMIZATION
+				===================================== */
+
+@media (max-width: 800px) {
+	.why-trimarga .why-motion-0 {
+		animation-duration: 14s;
+	}
+
+	.why-trimarga .why-motion-1 {
+		animation-duration: 4.5s;
+	}
+
+	.why-trimarga .reasonGrid .why-card .why-sculpture-2,
+	.why-trimarga .reasonGrid .why-card:hover .why-sculpture-2 {
+		animation-duration: 12s;
+	}
+}
+
+/* =====================================
+				   REDUCED MOTION ACCESSIBILITY
+				===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+	.why-trimarga .reasonGrid .why-card .why-motion,
+	.why-trimarga .reasonGrid .why-card .why-sculpture-2,
+	.why-trimarga .reasonGrid .why-card:hover .why-sculpture-2 {
+		animation: none;
+		transform: none;
+		will-change: auto;
+	}
 }
