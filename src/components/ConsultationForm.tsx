@@ -229,6 +229,7 @@ function FieldError({ name }: { name: string }) {
 	const message = React.useContext(Validation)[name];
 	return message ? (
 		<small
+			className="consultErr mt-[5px]"
 			style={{
 				display: "block",
 				color: "#ff6363",
@@ -236,7 +237,6 @@ function FieldError({ name }: { name: string }) {
 				fontFamily: "var(--font-inter), Inter, sans-serif",
 				lineHeight: 1.4,
 				fontWeight: 600,
-				marginTop: 1,
 			}}
 		>
 			{message}
@@ -400,14 +400,16 @@ export function ConsultationForm({ services, wa }: Props) {
 				noValidate
 				ref={formRef}
 				onChange={refresh}
-				className="book grid gap-[2px] bg-none p-0 [container-type:inline-size]"
+				className="book grid gap-[6px] bg-none p-1 [container-type:inline-size]"
 				onSubmit={send}
 			>
 				<style>{`
-.bookFields > .consultField {min-width:0;align-self:start}
+.bookFields > .consultField {min-width:0;align-self:start;padding-block:2px}
+.bookFields > .third,
+.bookFields > .wide {padding-block:2px}
 @container (min-width:540px){.bookFields > .consultField{grid-column:span 3}}
 `}</style>
-				<div className="bookFields grid gap-x-4 gap-y-[1px]">
+				<div className="bookFields grid gap-x-4 gap-y-[5px]">
 					{[
 						"Your name",
 						"Phone number",
@@ -466,7 +468,7 @@ export function ConsultationForm({ services, wa }: Props) {
 					<Accordion.Root
 						type="single"
 						collapsible
-						className="servicePick"
+						className="servicePick py-[2px]"
 						value={folds[0] || ""}
 						onValueChange={(v) => expand(v ? [v] : [])}
 					>
@@ -552,10 +554,10 @@ export function ConsultationForm({ services, wa }: Props) {
 				<fieldset
 					tabIndex={-1}
 					aria-invalid={!!errors.meeting}
-					className="appointment border-0 p-0"
+					className="appointment border-0 p-1"
 				>
 					<legend>Preferred date & time for a meeting</legend>
-					<div className="slotGrid grid gap-x-4 gap-y-[18px]">
+					<div className="slotGrid grid gap-x-4 gap-y-[22px]">
 						<div className="dayStrip grid grid-cols-5 gap-1.5" key={zone}>
 							{zone &&
 								getFiveDays(zone, Date.now()).map((d, i) => {
@@ -602,7 +604,7 @@ export function ConsultationForm({ services, wa }: Props) {
 					</p>
 					<FieldError name="meeting" />
 				</fieldset>
-				<div className="wide min-w-0">
+				<div className="wide min-w-0 py-[2px]">
 					<label className="box wide">
 						<span>Message</span>
 						<textarea

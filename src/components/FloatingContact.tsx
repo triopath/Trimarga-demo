@@ -11,6 +11,7 @@ export default function FloatingContact(props: Props) {
 	useEffect(() => {
 		const handle = () => show(true),
 			scroll = () => raise(scrollY > 700);
+
 		// One welcome per mobile tab. Subsequent navigation remains uninterrupted.
 		if (location.pathname === "/" && matchMedia("(max-width: 600px)").matches) {
 			try {
@@ -20,6 +21,12 @@ export default function FloatingContact(props: Props) {
 				}
 			} catch {}
 		}
+
+		const dock = document.querySelector<HTMLElement>(".quickDock");
+		if (dock) {
+			// Move whatever sets dock.style.translate here (for example: dock.style.translate = "0px -109px";)
+		}
+
 		window.addEventListener("openContactForm", handle);
 		window.addEventListener("scroll", scroll, { passive: true });
 		return () => {
@@ -30,7 +37,10 @@ export default function FloatingContact(props: Props) {
 
 	return (
 		<Dialog.Root open={open} onOpenChange={show}>
-			<div className="quickDock fixed bottom-[max(14px,env(safe-area-inset-bottom))] right-3 z-[25] grid gap-2">
+			<div
+				suppressHydrationWarning
+				className="quickDock fixed bottom-[max(14px,env(safe-area-inset-bottom))] right-3 z-[25] grid gap-2"
+			>
 				{up && (
 					<button
 						aria-label="Back to top"
