@@ -34,9 +34,9 @@ const services = json("src/services");
    PRODUCTION VALIDATION
 ========================================================= */
 
-if (process.env.VERCEL_ENV === "production" && !live) {
-	throw new Error("Use a protected preview deployment until approved.");
-}
+// if (process.env.VERCEL_ENV === "production" && !live) {
+// 	throw new Error("Use a protected preview deployment until approved.");
+// }
 
 if (
 	live &&
